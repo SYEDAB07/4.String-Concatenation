@@ -1,0 +1,147 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: sans-serif;
+  background: #f8f9fa;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;padding: 16px;
+}
+
+.card{
+  background: #ffffff;
+  max-width: 500px;
+  width: 100%;
+  padding: 40px 32px 36px;
+  border: 1px solid #e9ecef;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover{
+  transform: scale(1.01);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.10);
+}
+
+.card h1{
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 8px;
+}
+
+.title{
+  font-size: 1rem;
+  color: #636e72;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.display{
+  font-size: 2rem;
+  font-weight: 700;
+  color: #6c5ce7;
+  padding: 20px 16px;
+  background: #f5f6fa;
+  border-radius: 12px;
+  border: 2px solid #6c5ce7;
+  margin-bottom: 16px;
+  min-height: 80px;
+  display: flex;
+  justify-content: center;
+  word-break: break-word;
+}
+
+.input-name-section{
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.input-name{
+  flex: 1;
+  min-width: 120px;
+  text-align: left;
+}
+
+.input-name label{
+  display: flex;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2d3436;
+  margin-bottom: 4px;
+}
+
+.input-name input{
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 2px solid #dfe6e9;
+  border-radius: 8px;
+  background: transparent;
+  color: #1a1a2e;
+  transition: border-color .2s ease;
+}
+
+.input-name input:focus{
+  outline: none;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 0 3px rgba(108,92,231,0.15);
+}
+
+.add-name-btn{
+  background: #6c5ce7;
+  color: #ffffff;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 40px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(108,92,231,0.25);
+  width: 100%;
+  transition: background .2s ease, transform .15s ease;
+}
+
+.add-name-btn:hover{
+  background: #5a4bd1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(108,92,231,0.35);
+}
+
+.add-name-btn:active{
+  transform: scale(.97);
+}
+
+
+
+/* ===============Responsive============== */
+@media (max-width: 420px) {
+  .display{
+    font-size: 1.6rem;
+    min-height: 70px;
+    padding: 16px 12px;
+  }
+  .input-name-section{
+    flex-direction: column;
+    gap: 10px;
+  }
+  .input-name{
+    min-width: 100%;
+  }
+  .card h1{
+    font-size: 1.5rem;
+  }
+  .display{
+    font-size: .9rem;
+    min-height: 50px;
+  }
+}
